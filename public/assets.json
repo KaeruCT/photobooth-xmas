@@ -1,0 +1,367 @@
+{
+  "backgrounds": [
+    {
+      "id": "none",
+      "type": "none"
+    },
+    {
+      "id": "garden",
+      "type": "image",
+      "src": "/assets/backgrounds/bg1.png"
+    },
+    {
+      "id": "ocean",
+      "type": "image",
+      "src": "/assets/backgrounds/bg2.png"
+    },
+    {
+      "id": "sunset",
+      "type": "image",
+      "src": "/assets/backgrounds/bg3.png"
+    },
+    {
+      "id": "space",
+      "type": "image",
+      "src": "/assets/backgrounds/bg4.png"
+    }
+  ],
+  "props": [
+    {
+      "id": "none",
+      "layers": []
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "thumb": "/assets/props/santa-thumb.png",
+      "layers": [
+        {
+          "src": "/assets/props/santa-hat.png",
+          "anchor": "forehead",
+          "widthScale": 1.65,
+          "offsetY": -0.1,
+          "attachment": {
+            "x": 0.59,
+            "y": 0.74
+          }
+        },
+        {
+          "src": "/assets/props/santa-beard.png",
+          "anchor": "upperLip",
+          "widthScale": 1.15,
+          "offsetY": 0,
+          "attachment": {
+            "x": 0.5,
+            "y": 0.17
+          }
+        }
+      ]
+    },
+    {
+      "id": "santa-hat",
+      "name": "Santa hat",
+      "thumb": "/assets/props/santa-hat.png",
+      "layers": [
+        {
+          "src": "/assets/props/santa-hat.png",
+          "anchor": "forehead",
+          "widthScale": 1.65,
+          "offsetY": -0.1,
+          "attachment": {
+            "x": 0.59,
+            "y": 0.74
+          }
+        }
+      ]
+    },
+    {
+      "id": "reindeer",
+      "name": "Reindeer",
+      "thumb": "/assets/props/reindeer-thumb.png",
+      "layers": [
+        {
+          "src": "/assets/props/reindeer-antlers.png",
+          "anchor": "forehead",
+          "widthScale": 2.1,
+          "offsetY": -0.25,
+          "attachment": {
+            "x": 0.5,
+            "y": 0.68
+          }
+        },
+        {
+          "src": "/assets/props/reindeer-red-nose.png",
+          "anchor": "nose",
+          "widthScale": 0.55,
+          "offsetY": 0,
+          "attachment": {
+            "x": 0.44,
+            "y": 0.51
+          }
+        }
+      ]
+    }
+  ],
+  "cutouts": [
+    {
+      "id": "none",
+      "name": "None",
+      "src": null
+    },
+    {
+      "id": "santa-reindeer",
+      "name": "Santa Reindeer",
+      "category": "group",
+      "src": "/assets/cutouts/01-santa-reindeer.png",
+      "thumb": "/assets/cutouts/thumbs/01-santa-reindeer.png",
+      "openingBounds": {
+        "x": 0.17506631299734748,
+        "y": 0.316875,
+        "width": 0.6587091069849691,
+        "height": 0.19125
+      }
+    },
+    {
+      "id": "snowman-penguin",
+      "name": "Snowman Penguin",
+      "category": "group",
+      "src": "/assets/cutouts/02-snowman-penguin.png",
+      "thumb": "/assets/cutouts/thumbs/02-snowman-penguin.png",
+      "openingBounds": {
+        "x": 0.18213969938107868,
+        "y": 0.34625,
+        "width": 0.6410256410256411,
+        "height": 0.20625
+      }
+    },
+    {
+      "id": "elf-gingerbread",
+      "name": "Elf Gingerbread",
+      "category": "group",
+      "src": "/assets/cutouts/03-elf-gingerbread.png",
+      "thumb": "/assets/cutouts/thumbs/03-elf-gingerbread.png",
+      "openingBounds": {
+        "x": 0.17506631299734748,
+        "y": 0.324375,
+        "width": 0.6268788682581786,
+        "height": 0.18375
+      }
+    },
+    {
+      "id": "tree-snowman",
+      "name": "Tree Snowman",
+      "category": "group",
+      "src": "/assets/cutouts/04-tree-snowman.png",
+      "thumb": "/assets/cutouts/thumbs/04-tree-snowman.png",
+      "openingBounds": {
+        "x": 0.16887709991158267,
+        "y": 0.335,
+        "width": 0.6480990274093722,
+        "height": 0.18
+      }
+    },
+    {
+      "id": "santa-reindeer-penguin",
+      "name": "Santa Reindeer Penguin",
+      "category": "group",
+      "src": "/assets/cutouts/05-santa-reindeer-penguin.png",
+      "thumb": "/assets/cutouts/thumbs/05-santa-reindeer-penguin.png",
+      "openingBounds": {
+        "x": 0.1361626878868258,
+        "y": 0.353125,
+        "width": 0.7524314765694076,
+        "height": 0.208125
+      },
+      "openings": [
+        {
+          "x": 0.1361626878868258,
+          "y": 0.359375,
+          "width": 0.16357206012378425,
+          "height": 0.140625
+        },
+        {
+          "x": 0.44916003536693194,
+          "y": 0.353125,
+          "width": 0.15384615384615385,
+          "height": 0.14125
+        },
+        {
+          "x": 0.7232537577365163,
+          "y": 0.418125,
+          "width": 0.16534040671971706,
+          "height": 0.143125
+        }
+      ]
+    },
+    {
+      "id": "elf-tree",
+      "name": "Elf Tree",
+      "category": "group",
+      "src": "/assets/cutouts/06-elf-tree.png",
+      "thumb": "/assets/cutouts/thumbs/06-elf-tree.png",
+      "openingBounds": {
+        "x": 0.18037135278514588,
+        "y": 0.33125,
+        "width": 0.6427939876215738,
+        "height": 0.175
+      }
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "category": "single",
+      "src": "/assets/cutouts/07-santa.png",
+      "thumb": "/assets/cutouts/thumbs/07-santa.png",
+      "openingBounds": {
+        "x": 0.3748894783377542,
+        "y": 0.206875,
+        "width": 0.26171529619805484,
+        "height": 0.226875
+      }
+    },
+    {
+      "id": "elf",
+      "name": "Elf",
+      "category": "single",
+      "src": "/assets/cutouts/08-elf.png",
+      "thumb": "/assets/cutouts/thumbs/08-elf.png",
+      "openingBounds": {
+        "x": 0.3660477453580902,
+        "y": 0.255,
+        "width": 0.2475685234305924,
+        "height": 0.220625
+      }
+    },
+    {
+      "id": "reindeer",
+      "name": "Reindeer",
+      "category": "single",
+      "src": "/assets/cutouts/09-reindeer.png",
+      "thumb": "/assets/cutouts/thumbs/09-reindeer.png",
+      "openingBounds": {
+        "x": 0.367816091954023,
+        "y": 0.220625,
+        "width": 0.2572944297082228,
+        "height": 0.23375
+      }
+    },
+    {
+      "id": "snowman",
+      "name": "Snowman",
+      "category": "single",
+      "src": "/assets/cutouts/10-snowman.png",
+      "thumb": "/assets/cutouts/thumbs/10-snowman.png",
+      "openingBounds": {
+        "x": 0.3713527851458886,
+        "y": 0.235,
+        "width": 0.2519893899204244,
+        "height": 0.22625
+      }
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin",
+      "category": "single",
+      "src": "/assets/cutouts/11-penguin.png",
+      "thumb": "/assets/cutouts/thumbs/11-penguin.png",
+      "openingBounds": {
+        "x": 0.36074270557029176,
+        "y": 0.270625,
+        "width": 0.27320954907161804,
+        "height": 0.25
+      }
+    },
+    {
+      "id": "gingerbread",
+      "name": "Gingerbread",
+      "category": "single",
+      "src": "/assets/cutouts/12-gingerbread.png",
+      "thumb": "/assets/cutouts/thumbs/12-gingerbread.png",
+      "openingBounds": {
+        "x": 0.35190097259062775,
+        "y": 0.169375,
+        "width": 0.29000884173297964,
+        "height": 0.26
+      }
+    },
+    {
+      "id": "three-elves",
+      "name": "Three Elves",
+      "category": "group",
+      "src": "/assets/cutouts/13-three-elves.png",
+      "thumb": "/assets/cutouts/thumbs/13-three-elves.png",
+      "openingBounds": {
+        "x": 0.11317418213969938,
+        "y": 0.37625,
+        "width": 0.7692307692307693,
+        "height": 0.136875
+      },
+      "openings": [
+        {
+          "x": 0.11317418213969938,
+          "y": 0.37625,
+          "width": 0.15473032714412024,
+          "height": 0.136875
+        },
+        {
+          "x": 0.4182139699381079,
+          "y": 0.37625,
+          "width": 0.15473032714412024,
+          "height": 0.136875
+        },
+        {
+          "x": 0.7294429708222812,
+          "y": 0.37625,
+          "width": 0.15296198054818744,
+          "height": 0.136875
+        }
+      ]
+    },
+    {
+      "id": "santa-two-reindeer",
+      "name": "Santa two Reindeer",
+      "category": "group",
+      "src": "/assets/cutouts/14-santa-two-reindeer.png",
+      "thumb": "/assets/cutouts/thumbs/14-santa-two-reindeer.png",
+      "openingBounds": {
+        "x": 0.10256410256410256,
+        "y": 0.340625,
+        "width": 0.7904509283819628,
+        "height": 0.17125
+      },
+      "openings": [
+        {
+          "x": 0.10256410256410256,
+          "y": 0.380625,
+          "width": 0.14146772767462423,
+          "height": 0.13125
+        },
+        {
+          "x": 0.4420866489832007,
+          "y": 0.340625,
+          "width": 0.16268788682581786,
+          "height": 0.145625
+        },
+        {
+          "x": 0.7541998231653404,
+          "y": 0.380625,
+          "width": 0.138815207780725,
+          "height": 0.128125
+        }
+      ]
+    },
+    {
+      "id": "two-snowmen",
+      "name": "two Snowmen",
+      "category": "group",
+      "src": "/assets/cutouts/15-two-snowmen.png",
+      "thumb": "/assets/cutouts/thumbs/15-two-snowmen.png",
+      "openingBounds": {
+        "x": 0.1768346595932803,
+        "y": 0.328125,
+        "width": 0.6357206012378426,
+        "height": 0.1925
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "festive-photo-booth",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && node scripts/build.mjs",
+    "test": "vitest run",
+    "preview": "vite preview --host 0.0.0.0",
+    "test:browser": "playwright test",
+    "assets:generate": "python3 scripts/generate-assets.py",
+    "assets:wasm": "node scripts/sync-wasm.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.32",
+    "@sentry/browser": "^11.25.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@sentry/vite-plugin": "^11.25.0",
+    "@types/node": "^26.6.11",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.1",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}

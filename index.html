@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#103d31">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Festive Booth">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Festive Photo Booth</title>
+</head>
+<body>
+  <main class="booth">
+    <p id="status" class="sr-only" role="status"></p>
+    <div id="error" role="alert" hidden><p id="error-message"></p><button id="retry" aria-label="Try again"><img src="/icons/rotate-ccw.svg" alt=""></button></div>
+    <section class="stage" aria-label="Camera preview">
+      <video data-sentry-block id="video" playsinline muted></video><canvas data-sentry-block id="view"></canvas>
+      <img data-sentry-block id="review" alt="Your photo" hidden>
+    </section>
+    <button id="start" class="start" aria-label="Start camera"><img src="/icons/camera.svg" alt=""></button>
+    <div id="busy" role="status" aria-label="Loading" hidden></div>
+    <nav id="categories" aria-label="Choose decorations">
+      <button data-category="backgrounds" aria-label="Backgrounds"><img src="/icons/image.svg" alt=""></button>
+      <button data-category="props" aria-label="Props"><img src="/icons/wand-sparkles.svg" alt=""></button>
+      <button data-category="single" aria-label="Single person"><img src="/icons/user-round.svg" alt=""></button>
+      <button data-category="group" aria-label="Group"><img src="/icons/users-round.svg" alt=""></button>
+    </nav>
+    <section id="choices" aria-label="Choices"></section>
+    <div id="review-actions" hidden><button id="keep" aria-label="Keep photo"><img src="/icons/check.svg" alt=""></button><button id="retake" aria-label="Retake photo"><img src="/icons/rotate-ccw.svg" alt=""></button></div>
+    <button id="shutter" aria-label="Take photo" disabled><img src="/icons/camera.svg" alt=""></button>
+  </main>
+  <script type="module" src="/src/bootstrap.ts"></script>
+</body>
+</html>
